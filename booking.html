@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>caffee | Головна</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+   <div class="logo">
+            <img src="img/logo.jpg" alt="caffee logo">
+        </div>
+      <nav>
+           
+                <a href="index.html">Головна</a>
+                <a href="menu.html">Меню</a>
+                <a href="booking.html">Бронювання</a>
+
+            
+        </nav>
+    </header>
+
+    <main>
+ <h2>Бронювання столика </h2>
+   
+   <form> 
+       <label for="name"> ім'я   </label>
+       <input type="text" id="name" name="name" required>
+       
+        <label for="phone"> Тулефон  </label>
+       <input type="tel" id="phone" name="phone" required>
+       
+        <label for="date"> Дата </label>
+       <input type="date" id="date" name="date" required>
+       
+        <label for="time"> Час  </label>
+       <input type="time" id="time" time="time" required>
+       
+       
+       <label for="guests"> Кількість гостей</label>
+       <select id="name" name="guests">
+           <option>  1 </option>
+            <option>  2 </option>
+             <option>  3 </option>
+              <option>  4</option>
+               <option>  5+ </option>
+       </select>
+       
+       <button type="submit"> Забронювати </button>
+       
+   </form>
+   
+
+
+
+
+    </main>
+    <footer>
+        <p>&copy; 2024 caffee. Всі права захищені.</p>
+    </footer>
+</body>
+</html>
+
